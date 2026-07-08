@@ -1,0 +1,46 @@
+import React from "react";
+import Navbar from "./components/Navbar/Navbar";
+import About from "./components/About/About";
+import Skills from "./components/Skills/Skills";
+import Experience from "./components/Experience/Experience";
+
+import Education from "./components/Education/Education";
+import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
+import BlurBolb from "./BlurBolb";
+
+function App() {
+  return (
+    <div className="relative min-h-screen bg-[#050414] overflow-hidden">
+
+      {/* Background Grid */}
+      <div
+        className="
+          absolute inset-0
+          bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),
+          linear-gradient(to_bottom,#80808012_1px,transparent_1px)]
+          bg-[size:14px_24px]
+          [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_100%)]
+        "
+      />
+
+      {/* Blur Effects */}
+      <BlurBolb />
+
+      {/* Main Content */}
+      <div className="relative z-10">
+        <Navbar />
+        <About />
+        <Skills />
+        <Experience />
+        
+        <Education />
+        <Contact />
+        <Footer />
+      </div>
+
+    </div>
+  );
+}
+
+export default App;
